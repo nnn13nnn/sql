@@ -38,4 +38,6 @@ CREATE TABLE Customers (
 LEFT JOIN Orders ON
  Customers.CustomerID = Orders.CustomerID 
  WHERE Orders.OrderID IS NULL ;
+
+Εμφάνιση ονοματεπωνύμου κάθε πελάτη, το προιον που αγόρασε και το ποσό αλλά ΜΟΝΟ για όσους έχουν κάνει έγκυρη παραγγελία
  
