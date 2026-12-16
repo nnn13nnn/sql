@@ -6,7 +6,7 @@ CREATE TABLE players (
  name TEXT NOT NULL,
  password INTEGER NOT NULL,
  elo INTEGER DEFAULT 1200,
- games INTEGET DEFAULT 0
+ games INTEGER DEFAULT 0
 );
 
 INSERT INTO players (id, name, elo) VALUES (1, 'John' , 1500);
