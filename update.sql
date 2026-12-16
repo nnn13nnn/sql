@@ -4,7 +4,9 @@ DROP TABLE IF exists players;
 CREATE TABLE players (
  id  INTEGER PRIMARY KEY,
  name TEXT NOT NULL,
- elo INTEGER DEFAULT 1200
+ password INTEGER NOT NULL,
+ elo INTEGER DEFAULT 1200,
+ games INTEGET DEFAULT 0
 );
 
 INSERT INTO players (id, name, elo) VALUES (1, 'John' , 1500);
